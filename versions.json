@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "products": {
   "COEX | MX6000 Pro/ MX2000 Pro": "V1.5.1",
   "COEX | CX40 Pro": "V1.5.1",
@@ -57,10 +57,10 @@
   "LED Control System | XA50 Pro": "V1.0.3",
   "Processors | MG Series": "V3.2.1",
   "Processors | NovaPro UHD​ Jr": "V1.9.2.0.STD",
-  "Processors | VX400 Pro": "V1.4.1",
-  "Processors | VX600 Pro": "V1.4.1",
-  "Processors | VX1000 Pro": "V1.4.1",
-  "Processors | VX2000 Pro": "V1.4.1",
+  "Processors | VX400 Pro": "V1.5.0",
+  "Processors | VX600 Pro": "V1.5.0",
+  "Processors | VX1000 Pro": "V1.5.0",
+  "Processors | VX2000 Pro": "V1.5.0",
   "Processors | H2": "V2.3.0.0",
   "Processors | H5": "V2.3.0.0",
   "Processors | H9": "V2.3.0.0",
@@ -103,7 +103,7 @@
   "Software | VICP": "V13.3.0",
   "Software | Kompass FX3 Pro": "V2.7.0",
   "Software | NovaLCT": "V5.9.4",
-  "Software | Unico": "V2.8.0",
+  "Software | Unico": "V3.0.1",
   "LED Control System | FTSC4000": "V.1.2.0"
  }
 }
